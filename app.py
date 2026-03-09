@@ -1,5 +1,4 @@
 from itertools import product
-
 from flask import Flask, render_template, request, redirect, session, jsonify, flash
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
